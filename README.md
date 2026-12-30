@@ -8,7 +8,6 @@ Which customer group accounts for the most departures, and does it also have the
 
 ## 📊 Dashboard
 
-![Excel customer churn dashboard with all filters cleared](assets/dashboard.png)
 
 [Download the Excel workbook](Customer_Churn.xlsx)
 
